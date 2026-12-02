@@ -29,7 +29,7 @@ export default function SobreMi() {
               Daniel Antonio Hernández Norambuena
             </h1>
             <p className="mt-4 leading-relaxed text-mist">
-              Funcionario de Carabineros de Chile y Desarrollador Full-Stack.
+              Desarrollador Web y funcionario de Carabineros de Chile.
             </p>
             <p className="mt-2 text-sm tracking-wide text-accent">
               Desde la Región de La Araucanía, Chile — para el mundo.
@@ -39,41 +39,43 @@ export default function SobreMi() {
 
         {/* Historia */}
         <section className="mt-12 max-w-3xl">
-          <h2 className="text-xs font-medium tracking-[0.25em]">
-            MI HISTORIA
-          </h2>
+          <h2 className="text-xs font-medium tracking-[0.25em]">SOBRE MÍ</h2>
           <div className="mt-4 space-y-4 text-justify leading-relaxed text-mist">
             <p>
-              Soy Daniel Hernández Norambuena, funcionario activo de
-              Carabineros de Chile, con más de 13 años de trayectoria en el
-              servicio público. Durante este tiempo he desarrollado habilidades
-              fundamentales como la disciplina, el liderazgo, la comunicación
-              efectiva, el trabajo en equipo y la toma de decisiones bajo
-              presión, competencias que hoy forman parte de mi identidad
-              profesional. Actualmente, estoy ampliando mis conocimientos a
-              través de mis estudios en desarrollo de software, con formación
-              en gestión y desarrollo de software, orientando mi aprendizaje
-              hacia la creación de soluciones tecnológicas que respondan a
-              necesidades reales.
+              Soy Daniel Hernández Norambuena, funcionario activo de Carabineros
+              de Chile, con más de 13 años de trayectoria profesional. Durante
+              este tiempo he desarrollado competencias como disciplina,
+              liderazgo, comunicación efectiva, responsabilidad, adaptación y
+              resolución de problemas en entornos de alta exigencia.
             </p>
             <p>
-              Mi interés por la programación nació de la motivación por
-              comprender cómo funciona la tecnología y cómo puede utilizarse
-              para optimizar procesos, resolver problemas y facilitar el
-              trabajo de las personas. Por eso, he enfocado mi aprendizaje en
-              tecnologías como React, Next.js, TypeScript y bases de datos,
-              aplicando estos conocimientos en proyectos propios que me
-              permiten aprender, experimentar y crecer como desarrollador.
-              Entre mis proyectos destaca Guardia Virtual, una iniciativa que
-              busca aplicar inteligencia artificial para apoyar la elaboración
-              de documentos y optimizar procesos administrativos. También
-              trabajo en SIGED, un proyecto orientado a la gestión de eventos
-              delictuales en el sector retail. Creo que la experiencia
-              adquirida durante años de servicio, combinada con mi formación
-              tecnológica, me permite abordar los desafíos desde una
-              perspectiva diferente: comprender las necesidades, analizar los
-              problemas y buscar soluciones prácticas, eficientes y
-              responsables.
+              Paralelamente a mi carrera institucional, he orientado mi
+              desarrollo profesional hacia la tecnología, obteniendo el
+              Certificado en Desarrollo y Gestión de Software del Instituto
+              Profesional IPG. Mi formación comprende bases de datos
+              relacionales, ingeniería de software, programación Frontend,
+              Backend y programación orientada a objetos.
+            </p>
+            <p>
+              Actualmente estoy enfocado en el desarrollo web, creando
+              aplicaciones y soluciones digitales mediante tecnologías como
+              JavaScript, TypeScript, React, Next.js y MySQL.
+            </p>
+            <p>
+              He llevado estos conocimientos a la práctica mediante proyectos
+              personales como SIGED y Guardia Virtual, iniciativas que me
+              permiten enfrentar desafíos reales, fortalecer mis habilidades
+              técnicas y seguir creciendo como desarrollador.
+            </p>
+            <p className="text-sm">
+              Además, trabajo con HTML, CSS, Tailwind CSS, Node.js, SQL, Vercel
+              y GitHub.
+            </p>
+            <p>
+              Mi objetivo es participar en proyectos y colaboraciones remotas o
+              freelance, aportando responsabilidad, compromiso y conocimientos
+              tecnológicos, mientras continúo desarrollando mi carrera
+              institucional en Carabineros de Chile.
             </p>
           </div>
         </section>

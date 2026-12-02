@@ -116,17 +116,12 @@ const EDUCATION = [
   },
 ];
 
-const SKILLS = [
-  "React",
+const STACK = [
   "JavaScript",
   "TypeScript",
-  "HTML",
-  "CSS",
-  "Tailwind CSS",
-  "Node.js",
-  "SQL",
-  "Vercel",
-  "GitHub",
+  "React",
+  "Next.js",
+  "MySQL",
 ];
 
 export default function Home() {
@@ -147,17 +142,28 @@ export default function Home() {
       <div className="mx-auto max-w-[1100px] px-6 md:px-10">
         {/* Hero */}
         <section className="grid items-center gap-10 py-16 md:grid-cols-2 md:py-24">
-          <div>
-            <p className="text-xs font-medium tracking-[0.25em] text-slate-200">
-              DANIEL A. HERNANDEZ NORAMBUENA
+          <div className="rounded border border-line bg-panel p-6 md:p-8">
+            <p className="text-xs font-medium tracking-[0.25em] text-accent">
+              DANIEL A. HERNÁNDEZ NORAMBUENA
             </p>
-            <h1 className="mt-6 text-4xl font-bold leading-[1.05] tracking-tight md:text-[56px]">
-              FULL-STACK DEVELOPER
+            <h1 className="mt-4 text-4xl font-bold leading-[1.05] tracking-tight md:text-[52px]">
+              DESARROLLADOR WEB
             </h1>
-            <p className="mt-6 max-w-md leading-relaxed text-mist">
-              Construyo experiencias digitales donde la lógica del código y la
-              sensibilidad del diseño trabajan juntas.
+            <p className="mt-5 max-w-md leading-relaxed text-mist">
+              Desarrollo aplicaciones web y soluciones digitales combinando
+              tecnología, pensamiento analítico y experiencia profesional para
+              resolver problemas reales.
             </p>
+            <ul className="mt-6 flex flex-wrap gap-2">
+              {STACK.map((tech) => (
+                <li
+                  key={tech}
+                  className="rounded-full border border-accent/25 bg-abyss px-3 py-1 text-sm text-accent"
+                >
+                  {tech}
+                </li>
+              ))}
+            </ul>
           </div>
           <div aria-hidden="true">
             <MountainIllustration />
@@ -190,18 +196,6 @@ export default function Home() {
               </article>
             ))}
           </div>
-
-          {/* Stack */}
-          <ul className="mt-6 flex flex-wrap gap-2">
-            {SKILLS.map((skill) => (
-              <li
-                key={skill}
-                className="rounded border border-line px-3 py-1 text-sm text-mist"
-              >
-                {skill}
-              </li>
-            ))}
-          </ul>
 
           {/* Formación y certificaciones */}
           <div className="mt-10">

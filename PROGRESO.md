@@ -75,6 +75,14 @@ Portafolio funcional y verificable. Solo queda cierre: verificación responsive 
 - [x] Historia en `text-justify` estilo libro (2026-11-04).
 - Nota Guardia Virtual: no exponer link (pide login). Mostrar con fotos en fase 2; link a GitHub cuando el repo sea visible.
 
+## 14. Reposicionamiento "Desarrollador Web" (2026-12-01)
+- [x] Home hero: `FULL-STACK DEVELOPER` → `DESARROLLADOR WEB`, nueva bajada ("Desarrollo aplicaciones web y soluciones digitales...") y nombre en color acento.
+- [x] Hero dentro de tarjeta (`border-line bg-panel rounded`) con pills `JavaScript / TypeScript / React / Next.js / MySQL` (según maqueta).
+- [x] Se eliminó la fila de pills del stack largo (HTML, CSS, Tailwind, Node.js, SQL, Vercel, GitHub) para no duplicar tecnologías; la sección de certificaciones queda justo después de las cards.
+- [x] `sobre-mi`: titular "Desarrollador Web y funcionario de Carabineros de Chile" + sección `SOBRE MÍ` reescrita con los 5 párrafos nuevos (IPG, stack, SIGED/Guardia Virtual, objetivo freelance) + línea secundaria "Además, trabajo con HTML, CSS, Tailwind CSS, Node.js, SQL, Vercel y GitHub."
+- [x] PostgreSQL → MySQL en hero y en el párrafo de stack de `sobre-mi` (MySQL es lo que está estudiando). Los detalles de proyecto (`guardia-virtual`, `siged`) mantienen PostgreSQL porque es el stack real de esos repos.
+- [x] `npm run build` verde (2026-12-01).
+
 ## 13. Sección Formación y Certificaciones (2026-12-01)
 - [x] Home: nueva sección `FORMACIÓN Y CERTIFICACIONES` entre el stack de pills y los links GitHub/LinkedIn.
 - [x] 3 certificados reales en `public/pdf/` (nombres normalizados a slugs ASCII):
