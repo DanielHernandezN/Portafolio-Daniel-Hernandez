@@ -75,6 +75,15 @@ Portafolio funcional y verificable. Solo queda cierre: verificación responsive 
 - [x] Historia en `text-justify` estilo libro (2026-11-04).
 - Nota Guardia Virtual: no exponer link (pide login). Mostrar con fotos en fase 2; link a GitHub cuando el repo sea visible.
 
+## 13. Sección Formación y Certificaciones (2026-12-01)
+- [x] Home: nueva sección `FORMACIÓN Y CERTIFICACIONES` entre el stack de pills y los links GitHub/LinkedIn.
+- [x] 3 certificados reales en `public/pdf/` (nombres normalizados a slugs ASCII):
+  - `certificado-ipg-desarrollo-gestion-software.pdf` → Certificado en Desarrollo y Gestión de Software, Instituto Profesional IPG, 14-11-2026 (destacado, ancho completo, badge "FORMACIÓN PRINCIPAL").
+  - `certificado-javascript-es9-html-css3-nodejs.pdf` → Udemy / Nicolas Schurmann, 01-11-2023 + link de verificación `ude.my`.
+  - `certificado-javascript-total-udemy.pdf` → Udemy / Federico Garay, 06-06-2025 + link de verificación `ude.my`.
+- [x] Cada tarjeta: título, institución, "Fecha de obtención" y botón "Ver certificado →" (abre el PDF en pestaña nueva).
+- [x] `npm run build` verde (2026-12-01).
+
 ## 12. Unificación tipográfica y cierre (2026-11-04)
 - [x] Descripciones Guardia Virtual, SIGED y API Tareas en `text-justify text-lg` estilo libro.
 - [x] `PROGRESO.md` actualizado (estado código, stack real, deuda resuelta).

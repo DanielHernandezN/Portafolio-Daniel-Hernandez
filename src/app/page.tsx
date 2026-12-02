@@ -89,6 +89,33 @@ const PROJECTS = [
   },
 ];
 
+const EDUCATION = [
+  {
+    title: "Certificado en Desarrollo y Gestión de Software",
+    institution: "Instituto Profesional IPG",
+    date: "14 de noviembre de 2026",
+    url: "/pdf/certificado-ipg-desarrollo-gestion-software.pdf",
+    verifyUrl: null,
+    featured: true,
+  },
+  {
+    title: "Aprende JavaScript ES9, HTML, CSS3 y NodeJS desde cero",
+    institution: "Udemy — Nicolas Schurmann",
+    date: "1 de noviembre de 2023",
+    url: "/pdf/certificado-javascript-es9-html-css3-nodejs.pdf",
+    verifyUrl: "https://ude.my/UC-ee079b70-cef4-4c42-921b-8a8617e4e594",
+    featured: false,
+  },
+  {
+    title: "JavaScript TOTAL — De Cero a Programador Web en 18 Días",
+    institution: "Udemy — Federico Garay, Escuela Directa",
+    date: "6 de junio de 2025",
+    url: "/pdf/certificado-javascript-total-udemy.pdf",
+    verifyUrl: "https://ude.my/UC-dfc3b107-3d06-4dc9-992d-c60d52ebb88f",
+    featured: false,
+  },
+];
+
 const SKILLS = [
   "React",
   "JavaScript",
@@ -176,8 +203,60 @@ export default function Home() {
             ))}
           </ul>
 
+          {/* Formación y certificaciones */}
+          <div className="mt-10">
+            <h2 className="text-xs font-medium tracking-[0.25em]">
+              FORMACIÓN Y CERTIFICACIONES
+            </h2>
+            <div className="mt-6 grid gap-4 md:grid-cols-2">
+              {EDUCATION.map((item) => (
+                <article
+                  key={item.title}
+                  className={`flex flex-col rounded border bg-panel p-6 ${
+                    item.featured
+                      ? "border-accent/50 md:col-span-2"
+                      : "border-line"
+                  }`}
+                >
+                  {item.featured && (
+                    <p className="mb-3 text-[10px] font-medium tracking-[0.25em] text-accent">
+                      FORMACIÓN PRINCIPAL
+                    </p>
+                  )}
+                  <h3 className="text-lg font-semibold leading-snug">
+                    {item.title}
+                  </h3>
+                  <p className="mt-3 text-sm text-mist">{item.institution}</p>
+                  <p className="mt-1 text-sm text-mist">
+                    Fecha de obtención: {item.date}
+                  </p>
+                  <div className="mt-auto flex flex-wrap items-center gap-x-6 gap-y-2 pt-4">
+                    <a
+                      href={item.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-sm font-medium text-accent underline-offset-4 hover:underline"
+                    >
+                      Ver certificado →
+                    </a>
+                    {item.verifyUrl && (
+                      <a
+                        href={item.verifyUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-xs text-mist underline decoration-line underline-offset-4 hover:text-accent"
+                      >
+                        Verificar credencial
+                      </a>
+                    )}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </div>
+
           {/* Links — URLs pendientes del dueño */}
-          <div className="mt-6 flex gap-6 text-sm">
+          <div className="mt-10 flex gap-6 text-sm">
             <a
               href="https://github.com/DanielHernandezN"
               target="_blank"
